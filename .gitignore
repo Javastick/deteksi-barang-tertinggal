@@ -1,0 +1,28 @@
+# Folder Virtual Environment
+# Folder ini berisi semua library yang diinstall dan ukurannya bisa sangat besar.
+# Dapat dibuat ulang kapan saja menggunakan file requirements.txt.
+.venv/
+venv/
+
+# Folder data
+# Berisi video uji yang merupakan data, bukan kode sumber.
+videos/
+
+# File model AI
+# Model ini diunduh secara otomatis oleh library ultralytics.
+*.pt
+
+# File hasil atau output dari script
+# File-file ini dihasilkan saat script dijalankan, bukan bagian dari kode.
+*.json
+*.jpg
+*.png
+
+# Folder cache Python
+# Dibuat otomatis oleh Python dan tidak perlu dilacak.
+__pycache__/
+*.pyc
+
+# File konfigurasi IDE/Editor (opsional, tapi sangat direkomendasikan)
+.idea/
+.vscode/
