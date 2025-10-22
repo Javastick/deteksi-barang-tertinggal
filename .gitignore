@@ -4,9 +4,6 @@
 .venv/
 venv/
 
-# Folder data
-# Berisi video uji yang merupakan data, bukan kode sumber.
-videos/
 
 # File model AI
 # Model ini diunduh secara otomatis oleh library ultralytics.
